@@ -19,3 +19,5 @@
 [Constraints on primordial black holes as dark matter candidates from capture by neutron stars](https://arxiv.org/pdf/1301.4984.pdf)
 
 [Detecting Dark Matter with Imploding Pulsars in the Galactic Center](https://arxiv.org/pdf/1405.1031.pdf)
+
+[Velocity-induced collapses of stable neutron stars](https://arxiv.org/pdf/gr-qc/0107045.pdf)
