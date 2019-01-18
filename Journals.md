@@ -21,3 +21,9 @@
 [Detecting Dark Matter with Imploding Pulsars in the Galactic Center](https://arxiv.org/pdf/1405.1031.pdf)
 
 [Velocity-induced collapses of stable neutron stars](https://arxiv.org/pdf/gr-qc/0107045.pdf)
+
+### References for PAMR/AMRD
+
+[PAMR Reference Manual](http://laplace.phas.ubc.ca/Doc/pamr/PAMR_ref.pdf)
+
+[AMRD Reference Manual](http://laplace.phas.ubc.ca/Doc/pamr/AMRD_ref.pdf)
